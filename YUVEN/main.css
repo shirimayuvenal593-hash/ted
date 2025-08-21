@@ -1,0 +1,26 @@
+div{
+    background-color: yellowgreen;
+}
+article{background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE4d81tPV324ghV3HnXXRQJoLaqstDAOLImg&s");
+    height: 500px;
+    background-color: yellow;
+
+}
+select{
+    background-color: yellow;
+    border-radius: 100px;
+}
+
+
+value{
+    background-color: blue;
+}
+gers{
+    background-color: blue;
+}
+jers{
+    background-color: brown;
+}
+mum{
+    float: right;
+}
